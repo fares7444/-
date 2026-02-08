@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>صدقة جارية | إبراهيم علاء السيد</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background:#f7f9f6;
+  text-align:center;
+  padding:20px;
+}
+.card {
+  background:white;
+  padding:15px;
+  margin:15px auto;
+  max-width:400px;
+  border-radius:10px;
+  box-shadow:0 0 10px rgba(0,0,0,.1);
+}
+button {
+  background:#2e8b57;
+  color:white;
+  border:none;
+  padding:10px 15px;
+  border-radius:6px;
+  font-size:16px;
+  cursor:pointer;
+}
+.count {
+  margin:10px;
+  font-size:18px;
+}
+</style>
+</head>
+<body>
+
+<h1>صدقة جارية على روح</h1>
+<h2>إبراهيم علاء السيد</h2>
+<p>اللهم اجعل هذا الذكر في ميزان حسناته</p>
+
+<div class="card">
+  <h3>سبحان الله</h3>
+  <div class="count" id="c1">0</div>
+  <button onclick="inc('c1')">تسبيح</button>
+</div>
+
+<div class="card">
+  <h3>الحمد لله</h3>
+  <div class="count" id="c2">0</div>
+  <button onclick="inc('c2')">تسبيح</button>
+</div>
+
+<div class="card">
+  <h3>الله أكبر</h3>
+  <div class="count" id="c3">0</div>
+  <button onclick="inc('c3')">تسبيح</button>
+</div>
+
+<div class="card">
+  <h3>لا إله إلا الله</h3>
+  <div class="count" id="c4">0</div>
+  <button onclick="inc('c4')">تسبيح</button>
+</div>
+
+<script>
+function inc(id){
+  let el = document.getElementById(id);
+  el.innerText = parseInt(el.innerText) + 1;
+}
+</script>
+
+</body>
+</html>
